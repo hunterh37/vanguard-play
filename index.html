@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vanguard for Android</title>
+<meta name="description" content="Download Vanguard, a 6v6 four-lane arena game, for Android.">
+<meta property="og:title" content="Vanguard for Android">
+<meta property="og:description" content="Four lanes to siege. One spear through the middle.">
+<meta property="og:image" content="https://hunterh37.github.io/vanguard-play/img/icon.png">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Cinzel;src:url(fonts/Cinzel.ttf);font-weight:400 900;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/BarlowSemiCondensed-SemiBold.ttf);font-weight:400 700;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/BarlowSemiCondensed-ExtraBold.ttf);font-weight:800;font-display:swap}
+:root{--ink:#111b2b;--panel:#1b2940;--line:#34486a;--text:#eef3fa;--dim:#adbbd0;--gold:#f5b544}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font:600 18px/1.5 Barlow,system-ui,sans-serif}
+a{color:var(--gold)}
+a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+h1,h2{font-family:Cinzel,serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:30px;margin-bottom:20px}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;min-height:min(88vh,760px)}
+.say{padding:48px clamp(20px,5vw,80px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+h1{font-size:clamp(46px,6.4vw,92px);font-weight:800}
+.say>p{margin:14px 0 30px;font-size:21px;color:var(--dim);max-width:26em}
+.get{display:inline-block;background:var(--gold);color:#231703;text-decoration:none;font-weight:800;font-size:23px;padding:15px 34px;border-radius:8px}
+.get:hover{background:#ffc862}
+.say .meta{font-size:17px;margin:14px 0 0}
+.art{background:url(img/heroes.webp) 40% 50%/cover}
+main{max-width:1080px;margin:auto;padding:72px 20px 40px}
+section{margin-bottom:72px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.shots img{width:100%;height:auto;display:block;border-radius:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+ol,ul{margin:0;padding-left:1.2em}li{margin-bottom:8px}
+.build{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:130px 1fr auto;gap:6px 24px;align-items:start}
+.build b{font-size:22px;font-weight:800;line-height:1.2}
+.build time,.build small{color:var(--dim);display:block;font-size:16px}
+.build p{margin:0;white-space:pre-line}
+.build details{color:var(--dim);font-size:15px;margin-top:6px}summary{cursor:pointer}
+code{overflow-wrap:anywhere;font-size:13px}
+footer{color:var(--dim);font-size:15px;border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0}.art{order:-1;height:46vh;background-position:50% 40%}.say{padding:28px 20px 8px}.get{width:100%;text-align:center}main{padding-top:48px}.shots,.two{grid-template-columns:1fr}.two{gap:40px}.build{grid-template-columns:1fr auto}.build>div:nth-child(2){grid-column:1/-1;grid-row:2}}
+</style>
+<header class="hero">
+  <div class="say">
+    <h1>Vanguard</h1>
+    <p>Four lanes to siege. One spear through the middle. A 6v6 arena game for Android, with friends or bots.</p>
+    <a class="get" id="get" href="https://github.com/hunterh37/vanguard-play/releases/latest/download/Vanguard.apk">Download APK</a>
+    <p class="meta" id="meta">Early build. Android 8 or newer.</p>
+  </div>
+  <div class="art" role="img" aria-label="Four Vanguard heroes standing in a castle courtyard"></div>
+</header>
+<main>
+  <section class="shots" aria-label="Screenshots">
+    <img src="img/draft.webp" width="1400" height="646" alt="Choosing a hero">
+    <img src="img/siege.webp" width="1400" height="646" alt="A team attacking an enemy tower">
+    <img src="img/warden.webp" width="1400" height="646" alt="Heroes fighting the Warden in the centre">
+  </section>
+  <section class="two">
+    <div><h2>Install</h2><ol>
+      <li>Tap Download APK on your phone.</li>
+      <li>Open the file. If Android asks, allow your browser to install apps.</li>
+      <li>Tap Install. New builds install over the old one.</li></ol></div>
+    <div><h2>You need</h2><ul>
+      <li>Android 8 or newer, 64-bit ARM, with Vulkan</li>
+      <li>Internet for online matches. Practice works offline.</li>
+      <li>Up to a minute of patience for the first online match, while the server wakes up</li></ul></div>
+  </section>
+  <section><h2>Builds</h2><div id="builds"><p><a href="https://github.com/hunterh37/vanguard-play/releases">See all builds on GitHub</a></p></div></section>
+  <footer>Made by DicyaninLabs. <a href="credits.txt">Credits and licences</a></footer>
+</main>
+<script>
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e}
+const day=d=>new Date(d).toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})
+const mb=n=>(n/1e6).toFixed(1)+' MB'
+fetch('builds.json',{cache:'no-cache'}).then(r=>r.json()).then(all=>{
+  if(!all.length)return
+  const top=all[0]
+  get.href=top.url
+  meta.textContent=`Version ${top.version}, ${mb(top.size)}, ${day(top.date)}. Early build for Android 8 or newer.`
+  builds.replaceChildren(...all.map(b=>el('article',{className:'build'},
+    el('div',{},el('b',{textContent:b.version}),el('time',{dateTime:b.date,textContent:day(b.date)})),
+    el('div',{},el('p',{textContent:b.notes}),
+      ...(b.net!==top.net?[el('small',{textContent:'Too old for online matches.'})]:[]),
+      el('details',{},el('summary',{textContent:'SHA-256'}),el('code',{textContent:b.sha256}))),
+    el('a',{href:b.url,textContent:`Download, ${mb(b.size)}`}))))
+}).catch(()=>{})
+</script>
+</html>
