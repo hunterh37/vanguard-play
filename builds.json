@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "version": "0.1.0",
+    "code": 1,
+    "date": "2026-12-26T20:04:18Z",
+    "size": 21812703,
+    "sha256": "e8daf5b5449a310c387ccb8c952ac3a058e0e135487f56d5157872378d9246c8",
+    "net": 2,
+    "commit": "415321c+",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.1.0/Vanguard-0.1.0.apk",
+    "notes": "First public build.\nEight heroes, four lanes, 6v6.\nPlay online, with friends by code, or against bots at three strengths."
+  }
+]
