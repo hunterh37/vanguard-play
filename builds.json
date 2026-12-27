@@ -1,5 +1,17 @@
 [
   {
+    "platform": "android",
+    "version": "0.2.1",
+    "code": 3,
+    "date": "2026-12-27T14:56:02Z",
+    "size": 102889305,
+    "sha256": "cb664b1cb4483b2a2c5015d41a32789cf626c9024790b7adbb18f1737209bdc3",
+    "net": 8,
+    "commit": "01132b7+",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.1/Vanguard-0.2.1.apk",
+    "notes": "Seven new heroes: Korag, Zevtron, Granite, Raela, Qosmos, Orrix and Coyle. There are now 19.\nPlay with friends: parties, watching a match, chat, and glass to collect and trade.\nNew ways to learn: guided training, team fights to practise, a large map and a page on how the game works.\nLevels, daily rewards, missions, hero mastery and a log of your matches. Update to play online: older versions no longer connect."
+  },
+  {
     "version": "0.2.0",
     "code": 2,
     "date": "2026-12-27T01:07:02Z",

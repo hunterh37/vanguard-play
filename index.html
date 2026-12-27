@@ -2,9 +2,9 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vanguard for Android</title>
-<meta name="description" content="Download Vanguard, a 6v6 four-lane arena game, for Android.">
-<meta property="og:title" content="Vanguard for Android">
+<title>Vanguard for Windows, Mac and Android</title>
+<meta name="description" content="Download Vanguard, a 6v6 four-lane arena game, for Windows, Mac and Android.">
+<meta property="og:title" content="Vanguard">
 <meta property="og:description" content="Worlds collide. The Old Order against the Galactia.">
 <meta property="og:image" content="https://hunterh37.github.io/vanguard-play/img/icon.png">
 <link rel="icon" href="img/icon.png">
@@ -31,7 +31,14 @@ main{max-width:1080px;margin:auto;padding:72px 20px 40px}
 section{margin-bottom:72px}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .shots img{width:100%;height:auto;display:block;border-radius:8px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.systems{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
+.systems article{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column}
+.systems article.mine{border-color:var(--gold)}
+h3{font:800 28px/1.1 Cinzel,serif;margin:0 0 16px}
+.systems .get{text-align:center;font-size:20px;padding:12px}
+.systems .meta{color:var(--dim);font-size:15px;margin:10px 0 18px;min-height:1.5em}
+.systems .need{color:var(--dim);font-size:15px;margin:auto 0 0;padding-top:12px}
+.soon .get{background:none;border:1px solid var(--line);color:var(--dim);pointer-events:none}
 ol,ul{margin:0;padding-left:1.2em}li{margin-bottom:8px}
 .build{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:130px 1fr auto;gap:6px 24px;align-items:start}
 .build b{font-size:22px;font-weight:800;line-height:1.2}
@@ -40,14 +47,14 @@ ol,ul{margin:0;padding-left:1.2em}li{margin-bottom:8px}
 .build details{color:var(--dim);font-size:15px;margin-top:6px}summary{cursor:pointer}
 code{overflow-wrap:anywhere;font-size:13px}
 footer{color:var(--dim);font-size:15px;border-top:1px solid var(--line);padding-top:20px}
-@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0}.art{order:-1;height:46vh;background-position:50% 40%}.say{padding:28px 20px 8px}.get{width:100%;text-align:center}main{padding-top:48px}.shots,.two{grid-template-columns:1fr}.two{gap:40px}.build{grid-template-columns:1fr auto}.build>div:nth-child(2){grid-column:1/-1;grid-row:2}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0}.art{order:-1;height:46vh;background-position:50% 40%}.say{padding:28px 20px 8px}.get{width:100%;text-align:center}main{padding-top:48px}.shots,.systems{grid-template-columns:1fr}.build{grid-template-columns:1fr auto}.build>div:nth-child(2){grid-column:1/-1;grid-row:2}}
 </style>
 <header class="hero">
   <div class="say">
     <h1>Vanguard</h1>
-    <p>Worlds collide. The Old Order against the Galactia: a 6v6 arena game for Android, with friends or bots.</p>
-    <a class="get" id="get" href="https://github.com/hunterh37/vanguard-play/releases/latest/download/Vanguard.apk">Download APK</a>
-    <p class="meta" id="meta">Early build. Android 8 or newer.</p>
+    <p>Worlds collide. The Old Order against the Galactia: a 6v6 arena game for Windows, Mac and Android, with friends or bots.</p>
+    <a class="get" id="get" href="#systems">Download</a>
+    <p class="meta" id="meta">Early build for Windows, Mac and Android.</p>
   </div>
   <div class="art" role="img" aria-label="Heroes of both sides in front of the Warden, a chained giant of stone and teal light"></div>
 </header>
@@ -57,16 +64,17 @@ footer{color:var(--dim);font-size:15px;border-top:1px solid var(--line);padding-
     <img src="img/siege.webp" width="1400" height="646" alt="A team attacking an enemy tower">
     <img src="img/warden.webp" width="1400" height="646" alt="Heroes fighting the Warden in the centre">
   </section>
-  <section class="two">
-    <div><h2>Install</h2><ol>
-      <li>Tap Download APK on your phone.</li>
-      <li>Open the file. If Android asks, allow your browser to install apps.</li>
-      <li>Tap Install. New builds install over the old one.</li></ol></div>
-    <div><h2>You need</h2><ul>
-      <li>Android 8 or newer, 64-bit ARM, with Vulkan</li>
-      <li>Internet for online matches. Practice works offline.</li>
-      <li>Up to a minute of patience for the first online match, while the server wakes up</li></ul></div>
-  </section>
+  <section id="systems"><h2>Choose your system</h2><div class="systems">
+    <article id="windows"><h3>Windows</h3><a class="get" href="https://github.com/hunterh37/vanguard-play/releases">Download</a><p class="meta"></p>
+      <ol><li>Open VanguardSetup.</li><li class="warn">If Windows shows a blue warning, choose More info, then Run anyway. This early build has no certificate yet.</li><li>Click Install, then Play.</li></ol>
+      <p class="need">Windows 10 or 11, 64-bit, and a graphics card with a current Vulkan driver</p></article>
+    <article id="mac"><h3>Mac</h3><a class="get" href="https://github.com/hunterh37/vanguard-play/releases">Download</a><p class="meta"></p>
+      <ol><li>Open the disk image.</li><li>Drag Vanguard into Applications.</li><li>Open it from there.</li></ol>
+      <p class="need">macOS 13 or newer and a chip from Apple (M1 or later)</p></article>
+    <article id="android"><h3>Android</h3><a class="get" href="https://github.com/hunterh37/vanguard-play/releases/latest/download/Vanguard.apk">Download</a><p class="meta"></p>
+      <ol><li>Open the file on your phone.</li><li>If Android asks, allow your browser to install apps.</li><li>Tap Install. New builds install over the old one.</li></ol>
+      <p class="need">Android 8 or newer, 64-bit ARM, with Vulkan</p></article>
+  </div><p>Online matches need the internet, and the first one can take a minute while the server wakes up. Practice works offline.</p></section>
   <section><h2>Builds</h2><div id="builds"><p><a href="https://github.com/hunterh37/vanguard-play/releases">See all builds on GitHub</a></p></div></section>
   <footer>Made by DicyaninLabs. <a href="credits.txt">Credits and licences</a></footer>
 </main>
@@ -76,11 +84,18 @@ const day=d=>new Date(d).toLocaleDateString(undefined,{year:'numeric',month:'sho
 const mb=n=>(n/1e6).toFixed(1)+' MB'
 fetch('builds.json',{cache:'no-cache'}).then(r=>r.json()).then(all=>{
   if(!all.length)return
-  const top=all[0]
-  get.href=top.url
-  meta.textContent=`Version ${top.version}, ${mb(top.size)}, ${day(top.date)}. Early build for Android 8 or newer.`
+  const ua=navigator.userAgent,names={windows:'Windows',mac:'Mac',android:'Android'}
+  const mine=/Android/.test(ua)?'android':/iPhone|iPad/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1)?'':/Mac/.test(ua)?'mac':/Windows/.test(ua)?'windows':''
+  all.forEach(b=>b.platform||='android')
+  const newest={};for(const b of all)newest[b.platform]||=b
+  for(const p in names){const card=document.getElementById(p),b=newest[p],a=card.querySelector('.get'),m=card.querySelector('.meta')
+    card.classList.toggle('mine',p===mine)
+    if(b){a.href=b.url;m.textContent=`Version ${b.version}, ${mb(b.size)}, ${day(b.date)}`}
+    else{card.classList.add('soon');a.textContent='Not out yet';a.removeAttribute('href')}}
+  if(newest[mine]){const b=newest[mine];get.href=b.url;get.textContent='Download for '+names[mine];meta.textContent=`Version ${b.version}, ${mb(b.size)}, ${day(b.date)}. Early build.`}
+  const top={net:Math.max(...all.map(b=>b.net))}
   builds.replaceChildren(...all.map(b=>el('article',{className:'build'},
-    el('div',{},el('b',{textContent:b.version}),el('time',{dateTime:b.date,textContent:day(b.date)})),
+    el('div',{},el('b',{textContent:b.version}),el('small',{textContent:names[b.platform]}),el('time',{dateTime:b.date,textContent:day(b.date)})),
     el('div',{},el('p',{textContent:b.notes}),
       ...(b.net!==top.net?[el('small',{textContent:'Too old for online matches.'})]:[]),
       el('details',{},el('summary',{textContent:'SHA-256'}),el('code',{textContent:b.sha256}))),
