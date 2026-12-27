@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.2.0",
+    "code": 2,
+    "date": "2026-12-27T01:07:02Z",
+    "size": 44451251,
+    "sha256": "547fed8c1a766dcf375256900aee5bef23a219c2177a67cd4e559d0c1781b5c4",
+    "net": 3,
+    "commit": "661dd6e",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.0/Vanguard-0.2.0.apk",
+    "notes": "A whole new look: moonlight, hammered metal, fire and neon.\nTwo worlds at war. Pick a side, the Old Order or the Galactia, with six heroes each.\nFour new heroes: Odrun, Rukka, Vesh and Ione Sarr.\nTake the Warden and he walks for the Old Order, or the Galactia fleet strikes from orbit."
+  },
+  {
     "version": "0.1.0",
     "code": 1,
     "date": "2026-12-26T20:04:18Z",
