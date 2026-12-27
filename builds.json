@@ -1,6 +1,18 @@
 [
   {
     "platform": "android",
+    "version": "0.2.2",
+    "code": 4,
+    "date": "2026-12-27T20:11:45Z",
+    "size": 119191230,
+    "sha256": "d33492e3f26193c1f50dae5647ab1ea2864d3c5e489076fe519922255102fdcb",
+    "net": 9,
+    "commit": "816d70f",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.2/Vanguard-0.2.2.apk",
+    "notes": "New hero: Dravax. There are now 20, and each one moves, strikes and uses the ultimate in their own way. New recorded sounds.\nLantern Night, the New Year's event, from 28 December to 14 January.\nAlso new: a free pack every day, a sticker album, killcams to post and vote for, invites, and more XP for matches with friends.\nUpdate to play online: older versions no longer connect."
+  },
+  {
+    "platform": "android",
     "version": "0.2.1",
     "code": 3,
     "date": "2026-12-27T14:56:02Z",
