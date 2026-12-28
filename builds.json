@@ -1,6 +1,18 @@
 [
   {
     "platform": "android",
+    "version": "0.2.4",
+    "code": 6,
+    "date": "2026-12-28T12:50:47Z",
+    "size": 138138640,
+    "sha256": "15da23784dd20ca3bc2123977dea3ff0116161a2c8191a2b94eb19fc13b3a34a",
+    "net": 12,
+    "commit": "387ccab",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.4/Vanguard-0.2.4.apk",
+    "notes": "Ulix joins as the ninth hero. The first twelve heroes are no longer offered.\nNew: five pets, hero trials, trinkets from skin boxes, shops with keepers in the bases, a replay after you fall.\nThe home screen has a new card carousel, and you can chat in your party.\nUpdate to play online: older versions no longer connect."
+  },
+  {
+    "platform": "android",
     "version": "0.2.3",
     "code": 5,
     "date": "2026-12-28T00:51:57Z",
