@@ -1,6 +1,18 @@
 [
   {
     "platform": "android",
+    "version": "0.2.3",
+    "code": 5,
+    "date": "2026-12-28T00:51:57Z",
+    "size": 120024238,
+    "sha256": "4fb95de9cca49468afe075c203bc87283844c9a66c972f81fd734bed9383f6b6",
+    "net": 10,
+    "commit": "a6bc71e",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.3/Vanguard-0.2.3.apk",
+    "notes": "Levels now go to 100, with rewards for the first five days and more missions. A new forum and chat before a match.\nBetter walls and new bushes, darker fog, Blink by dragging, and Smite and a knife for the jungler.\nThe game now asks your age and agreement to the terms once. Sounds are tuned, and a friend coming online shows their hero.\nUpdate to play online: older versions no longer connect."
+  },
+  {
+    "platform": "android",
     "version": "0.2.2",
     "code": 4,
     "date": "2026-12-27T20:11:45Z",
