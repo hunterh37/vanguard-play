@@ -1,6 +1,18 @@
 [
   {
     "platform": "android",
+    "version": "0.2.5",
+    "code": 7,
+    "date": "2026-12-29T00:18:52Z",
+    "size": 144085766,
+    "sha256": "28306dff61fbb54d4bf210e7ca62e67429bf353edf52efb68c6b7ba7043dcbd0",
+    "net": 15,
+    "commit": "c7ddcdd",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.5/Vanguard-0.2.5.apk",
+    "notes": "Flint is a new hero. Cut trees, mine rocks and grow patches, and build with what you gather.\nIf the game closes during an online match, you can go back to it. Tap an enemy hero's face to lock your blows and abilities on to them.\nAt the table before a match you see each other's looks and can swap places. Fights are easier to read: enemy areas have teeth, and towers show their reach and whom they aim at.\nUpdate to play online: older versions no longer connect."
+  },
+  {
+    "platform": "android",
     "version": "0.2.4",
     "code": 6,
     "date": "2026-12-28T12:50:47Z",
