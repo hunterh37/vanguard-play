@@ -1,6 +1,18 @@
 [
   {
     "platform": "android",
+    "version": "0.2.6",
+    "code": 8,
+    "date": "2026-12-29T14:04:30Z",
+    "size": 154831499,
+    "sha256": "4fe4efd45eacfc9c4209ec6eeb70f03cbef2ec7f7dce4289179678997a22efa8",
+    "net": 18,
+    "commit": "a257e18",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.6/Vanguard-0.2.6.apk",
+    "notes": "Ilyra, Sivane and Solomon are new heroes. The twelve first heroes are gone from the game.\nThe Clearing: a round meadow where up to a hundred people meet and fight. A daily drill, goals and hero stories.\nPainted pictures for every item, new bodies and movement for the heroes, and smoother fights and menus.\nUpdate to play online: older versions no longer connect."
+  },
+  {
+    "platform": "android",
     "version": "0.2.5",
     "code": 7,
     "date": "2026-12-29T00:18:52Z",
