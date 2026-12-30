@@ -1,6 +1,18 @@
 [
   {
     "platform": "android",
+    "version": "0.2.9",
+    "code": 11,
+    "date": "2026-12-30T04:20:56Z",
+    "size": 170583633,
+    "sha256": "6439f007512826eae3e56e84634cc2090aba6df2199752db9ac662ed34dd1de1",
+    "net": 20,
+    "commit": "3b099e7+",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.9/Vanguard-0.2.9.apk",
+    "notes": "New champion models\n\nUpdated looks for every hero on the loading page, in matches and in the shop."
+  },
+  {
+    "platform": "android",
     "version": "0.2.8",
     "code": 10,
     "date": "2026-12-30T00:27:48Z",
