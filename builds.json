@@ -1,6 +1,18 @@
 [
   {
     "platform": "android",
+    "version": "0.2.11",
+    "code": 13,
+    "date": "2026-12-30T16:54:03Z",
+    "size": 284886392,
+    "sha256": "428d72683fc62cb8be7f17140b7906f44a72348e5a1d2f79603437930af04a91",
+    "net": 20,
+    "commit": "c09a1a6",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.11/Vanguard-0.2.11.apk",
+    "notes": "- Updated champion models and textures, and refreshed the Android launcher icon.\n- Sivane can place up to 10 mirrors. Each Laser bounce adds 8 seconds to the mirror’s remaining lifetime.\n- Improved the in-game report editor and corrected the rail HUD layout."
+  },
+  {
+    "platform": "android",
     "version": "0.2.10",
     "code": 12,
     "date": "2026-12-30T13:08:21Z",
