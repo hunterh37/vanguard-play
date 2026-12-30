@@ -1,6 +1,18 @@
 [
   {
     "platform": "android",
+    "version": "0.2.10",
+    "code": 12,
+    "date": "2026-12-30T13:08:21Z",
+    "size": 181768724,
+    "sha256": "6caff9e6ab07e57f0598472b849ec241a9f57a9c53715ed2f8908cd9f33c0bcf",
+    "net": 20,
+    "commit": "b697f32+",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.10/Vanguard-0.2.10.apk",
+    "notes": "Vanguard 0.2.9 - Android (build 11, NetVersion 20)\n\n- Qosmos rework: Blood Trail stuns on every third landed basic attack; Overcharge's third-hit charge launches lightning orbs that bounce up to 3 times; Orrery now lasts 6 seconds and pulses a stun every 3 seconds.\n- Orrix: Orrery lasts 6 seconds with a 3-second stun pulse.\n- Update to play online: this version uses NetVersion 20, so the match server and profile service go out at the same time and older clients can no longer connect.\n\nBuilt from the current tree (includes uncommitted session changes), signed with the release key."
+  },
+  {
+    "platform": "android",
     "version": "0.2.9",
     "code": 11,
     "date": "2026-12-30T04:20:56Z",
