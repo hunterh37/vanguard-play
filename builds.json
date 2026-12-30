@@ -1,6 +1,18 @@
 [
   {
     "platform": "android",
+    "version": "0.2.8",
+    "code": 10,
+    "date": "2026-12-30T00:27:48Z",
+    "size": 179859363,
+    "sha256": "b8e3e990dd141c90f3b3e0f0fec59c62ff6f40db48cbd07e2b91cf3147122fb2",
+    "net": 19,
+    "commit": "970a03a+",
+    "url": "https://github.com/hunterh37/vanguard-play/releases/download/v0.2.8/Vanguard-0.2.8.apk",
+    "notes": "Abilities that fly or run along the ground now stop at walls.\nZoom the match camera with two fingers. More moments in matches and menus are called out and heard.\nHeroes move and fight with new detail, and new paintings show each of them.\nUpdate to play online: older versions no longer connect."
+  },
+  {
+    "platform": "android",
     "version": "0.2.7",
     "code": 9,
     "date": "2026-12-29T22:09:44Z",
