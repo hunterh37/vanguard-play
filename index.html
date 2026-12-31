@@ -1,108 +1,13 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cosmic &amp; Crown for Windows, Mac and Android</title>
-<meta name="description" content="Download Cosmic &amp; Crown, a 6v6 four-lane arena game, for Windows, Mac and Android.">
-<meta property="og:title" content="Cosmic &amp; Crown">
-<meta property="og:description" content="Worlds collide. The Old Order against the Galactia.">
-<meta property="og:image" content="https://hunterh37.github.io/vanguard-play/img/share.jpg?2">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/icon.png">
-<style>
-@font-face{font-family:Cinzel;src:url(fonts/Cinzel.ttf);font-weight:400 900;font-display:swap}
-@font-face{font-family:Barlow;src:url(fonts/BarlowSemiCondensed-SemiBold.ttf);font-weight:400 700;font-display:swap}
-@font-face{font-family:Barlow;src:url(fonts/BarlowSemiCondensed-ExtraBold.ttf);font-weight:800;font-display:swap}
-:root{--ink:#0b0c14;--panel:#151726;--line:#34354c;--text:#eef3fa;--dim:#adbbd0;--gold:#f5b544}
-*{box-sizing:border-box}
-body{margin:0;background:var(--ink);color:var(--text);font:600 18px/1.5 Barlow,system-ui,sans-serif}
-a{color:var(--gold)}
-a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
-h1,h2{font-family:Cinzel,serif;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:30px;margin-bottom:20px}
-.hero{display:grid;grid-template-columns:1fr 1.15fr;min-height:min(88vh,760px)}
-.say{padding:48px clamp(20px,5vw,80px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-h1{width:100%}
-h1 img{display:block;width:min(540px,100%);height:auto;margin:0 0 6px -8px}
-.say>p{margin:14px 0 30px;font-size:21px;color:var(--dim);max-width:26em}
-.get{display:inline-block;background:var(--gold);color:#231703;text-decoration:none;font-weight:800;font-size:23px;padding:15px 34px;border-radius:8px}
-.get:hover{background:#ffc862}
-.say .meta{font-size:17px;margin:14px 0 0}
-.art{background:url(img/heroes.webp) 40% 50%/cover}
-main{max-width:1080px;margin:auto;padding:72px 20px 40px}
-section{margin-bottom:72px}
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.shots img{width:100%;height:auto;display:block;border-radius:8px}
-.systems{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
-.systems article{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column}
-.systems article.mine{border-color:var(--gold)}
-h3{font:800 28px/1.1 Cinzel,serif;margin:0 0 16px}
-.systems .get{text-align:center;font-size:20px;padding:12px}
-.systems .meta{color:var(--dim);font-size:15px;margin:10px 0 18px;min-height:1.5em}
-.systems .need{color:var(--dim);font-size:15px;margin:auto 0 0;padding-top:12px}
-.soon .get{background:none;border:1px solid var(--line);color:var(--dim);pointer-events:none}
-ol,ul{margin:0;padding-left:1.2em}li{margin-bottom:8px}
-.build{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:130px 1fr auto;gap:6px 24px;align-items:start}
-.build b{font-size:22px;font-weight:800;line-height:1.2}
-.build time,.build small{color:var(--dim);display:block;font-size:16px}
-.build p{margin:0;white-space:pre-line}
-.build details{color:var(--dim);font-size:15px;margin-top:6px}summary{cursor:pointer}
-code{overflow-wrap:anywhere;font-size:13px}
-footer{color:var(--dim);font-size:15px;border-top:1px solid var(--line);padding-top:20px}
-@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0}.art{order:-1;height:46vh;background-position:50% 40%}.say{padding:28px 20px 8px}.get{width:100%;text-align:center}main{padding-top:48px}.shots,.systems{grid-template-columns:1fr}.build{grid-template-columns:1fr auto}.build>div:nth-child(2){grid-column:1/-1;grid-row:2}}
-</style>
-<header class="hero">
-  <div class="say">
-    <h1><img src="img/logo.webp?2" width="1473" height="683" alt="Cosmic &amp; Crown"></h1>
-    <p>Worlds collide. The Old Order against the Galactia: a 6v6 arena game for Windows, Mac and Android, with friends or bots.</p>
-    <a class="get" id="get" href="#systems">Download</a>
-    <p class="meta" id="meta">Early build for Windows, Mac and Android.</p>
-  </div>
-  <div class="art" role="img" aria-label="The ten heroes of both sides in front of the Warden"></div>
-</header>
-<main>
-  <section class="shots" aria-label="Screenshots">
-    <img src="img/draft.webp" width="1400" height="646" alt="Choosing a hero">
-    <img src="img/siege.webp" width="1400" height="646" alt="A fight at a tower">
-    <img src="img/warden.webp" width="1400" height="646" alt="The Warden wakes and walks with a team">
-  </section>
-  <section id="systems"><h2>Choose your system</h2><div class="systems">
-    <article id="windows"><h3>Windows</h3><a class="get" href="https://github.com/hunterh37/vanguard-play/releases">Download</a><p class="meta"></p>
-      <ol><li>Open VanguardSetup.</li><li class="warn">If Windows shows a blue warning, choose More info, then Run anyway. This early build has no certificate yet.</li><li>Click Install, then Play.</li></ol>
-      <p class="need">Windows 10 or 11, 64-bit, and a graphics card with a current Vulkan driver</p></article>
-    <article id="mac"><h3>Mac</h3><a class="get" href="https://github.com/hunterh37/vanguard-play/releases">Download</a><p class="meta"></p>
-      <ol><li>Open the disk image.</li><li>Drag Cosmic &amp; Crown into Applications.</li><li>Open it from there.</li></ol>
-      <p class="need">macOS 13 or newer and a chip from Apple (M1 or later)</p></article>
-    <article id="android"><h3>Android</h3><a class="get" href="https://github.com/hunterh37/vanguard-play/releases/latest/download/Vanguard.apk">Download</a><p class="meta"></p>
-      <ol><li>Open the file on your phone.</li><li>If Android asks, allow your browser to install apps.</li><li>Tap Install. New builds install over the old one.</li></ol>
-      <p class="need">Android 8 or newer, 64-bit ARM, with Vulkan</p></article>
-  </div><p>Online matches need the internet, and the first one can take a minute while the server wakes up. Practice works offline.</p></section>
-  <section><h2>Builds</h2><div id="builds"><p><a href="https://github.com/hunterh37/vanguard-play/releases">See all builds on GitHub</a></p></div></section>
-  <footer>Made by DicyaninLabs. <a href="https://vanguard-arena.onrender.com/terms">Terms of Use</a>, <a href="https://vanguard-arena.onrender.com/privacy">Privacy Policy</a>, <a href="https://vanguard-arena.onrender.com/parents">For parents</a>, <a href="https://vanguard-arena.onrender.com/support">Support</a></footer>
-</main>
-<script>
-const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e}
-const day=d=>new Date(d).toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'})
-const mb=n=>(n/1e6).toFixed(1)+' MB'
-fetch('builds.json',{cache:'no-cache'}).then(r=>r.json()).then(all=>{
-  if(!all.length)return
-  const ua=navigator.userAgent,names={windows:'Windows',mac:'Mac',android:'Android'}
-  const mine=/Android/.test(ua)?'android':/iPhone|iPad/.test(ua)||(/Mac/.test(ua)&&navigator.maxTouchPoints>1)?'':/Mac/.test(ua)?'mac':/Windows/.test(ua)?'windows':''
-  all.forEach(b=>b.platform||='android')
-  const newest={};for(const b of all)newest[b.platform]||=b
-  for(const p in names){const card=document.getElementById(p),b=newest[p],a=card.querySelector('.get'),m=card.querySelector('.meta')
-    card.classList.toggle('mine',p===mine)
-    if(b){a.href=b.url;m.textContent=`Version ${b.version}, ${mb(b.size)}, ${day(b.date)}`}
-    else{card.classList.add('soon');a.textContent='Not out yet';a.removeAttribute('href')}}
-  if(newest[mine]){const b=newest[mine];get.href=b.url;get.textContent='Download for '+names[mine];meta.textContent=`Version ${b.version}, ${mb(b.size)}, ${day(b.date)}. Early build.`}
-  const top={net:Math.max(...all.map(b=>b.net))}
-  builds.replaceChildren(...all.map(b=>el('article',{className:'build'},
-    el('div',{},el('b',{textContent:b.version}),el('small',{textContent:names[b.platform]}),el('time',{dateTime:b.date,textContent:day(b.date)})),
-    el('div',{},el('p',{textContent:b.notes}),
-      ...(b.net!==top.net?[el('small',{textContent:'Too old for online matches.'})]:[]),
-      el('details',{},el('summary',{textContent:'SHA-256'}),el('code',{textContent:b.sha256}))),
-    el('a',{href:b.url,textContent:`Download, ${mb(b.size)}`}))))
-}).catch(()=>{})
-</script>
+<meta name="robots" content="noindex,follow">
+<title>Cosmic &amp; Crown | Android download</title>
+<link rel="canonical" href="https://cosmicandcrown.com/download">
+<meta http-equiv="refresh" content="0;url=https://cosmicandcrown.com/download">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#070b1c;color:#fff6e4;font:18px/1.55 system-ui;text-align:center}a{color:#ffda82}</style>
+</head>
+<body><main><h1>Cosmic &amp; Crown</h1><p><a href="https://cosmicandcrown.com/download">Continue to the official download page</a></p></main></body>
 </html>
